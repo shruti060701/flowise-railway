@@ -8,6 +8,14 @@
 Live project: `https://railway.com/project/050e2604-6fb0-43a6-a494-28a817aeb358`
 Live domain: `https://flowise-railway-production-a7e3.up.railway.app`
 
+## Healthcheck (set explicitly in the composer, `railway.toml` does not carry through automatically)
+
+- **Service:** `flowise-railway` (the app service, not Postgres)
+- **Path:** `/api/v1/ping`
+- **Timeout:** `300` seconds
+- **`RAILWAY_HEALTHCHECK_PATH` variable:** set to `/api/v1/ping` with description "The endpoint Railway uses to verify the service is healthy." (per this project's standing composer convention for auto-injected variables)
+- Confirmed live: returns real `200 OK` with body `pong`.
+
 ## Deploy Verification (all confirmed live, 2026-08-03)
 
 - [x] Clean boot with zero errors blocking startup. One non-fatal error logged (`Cannot find module '@smithy/eventstream-codec'`, an optional dependency missing from Flowise's own upstream npm package for the AWS Bedrock node specifically) — does not block the rest of the app, confirmed via `🎉 All initialization steps completed successfully!` immediately after.
