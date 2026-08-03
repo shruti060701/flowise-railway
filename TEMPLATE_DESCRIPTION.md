@@ -19,7 +19,7 @@ Every flow you build in Flowise stores API keys for your LLM providers, connecti
 
 ## Why Deploy Flowise, the Open-Source Langflow & Retool-for-AI Alternative, on Railway (Railway Free Trial)
 
-Flowise Cloud's paid plans start at $35/month (Starter) and jump to $65/month (Pro) once you exceed metered prediction limits, a moderately busy chatbot can burn through 10,000 predictions a month fast. Self-hosted Flowise on Railway has no prediction metering, your only real ongoing cost is LLM API usage itself. Railway's $5 free trial covers your first month.
+Flowise Cloud's paid plans start at $35/month (Starter) and jump to $65/month (Pro) once you exceed metered prediction limits, a busy chatbot can burn through 10,000 predictions a month fast. Self-hosted Flowise on Railway has no prediction metering, your only ongoing cost is LLM API usage itself. Railway's $5 trial covers your first month.
 
 ### Railway vs Other Hosting Providers and VPS for Flowise Self Hosting
 
